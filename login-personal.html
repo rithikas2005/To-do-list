@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="login-container">
+        <h1>To-Do List</h1>
+        <h2>Personnel Pillar Planner</h2>
+        <p class="quote">"The best preparation for tomorrow is doing your best today"</p>
+        
+        <form id="loginForm" onsubmit="handleLogin(event, 'personal')">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Enter your username" required>
+            </div>
+            
+            <div class="input-group">
+                <label>Passcode</label>
+                <input type="password" id="passcode" placeholder="Enter your passcode" required>
+            </div>
+            
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

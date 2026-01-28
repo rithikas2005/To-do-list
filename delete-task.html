@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Task</title>
+    <link rel="stylesheet" href="task-pages.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">Delete Task</h1>
+    
+    <div class="delete-container">
+        <div class="view-all-container" onclick="toggleTaskList()">
+            <h3>View All Tasks</h3>
+        </div>
+        
+        <div id="taskList" style="display: none;"></div>
+        
+        <button id="deleteBtn" onclick="deleteTask()" class="delete-btn" style="display: none;">Delete Permanently</button>
+    </div>
+    
+    <button onclick="window.location.href='dashboard.html'" class="back-btn">Back to Dashboard</button>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="delete-task.js"></script>
+</body>
+</html>

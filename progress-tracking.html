@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracking</title>
+    <link rel="stylesheet" href="task-pages.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">Progress Tracking</h1>
+    
+    <div class="progress-container">
+        <div id="taskProgressList"></div>
+        
+        <div class="update-section">
+            <h3>Update Daily Progress</h3>
+            <select id="taskSelectProgress">
+                <option value="">-- Select a task --</option>
+            </select>
+            <input type="number" id="progressInput" min="0" max="100" placeholder="Progress %">
+            <button onclick="updateProgress()" class="update-btn" style="margin: 20px auto; display: block;">Update</button>
+        </div>
+    </div>
+    
+    <button onclick="window.location.href='dashboard.html'" class="back-btn">Back to Dashboard</button>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="progress-tracking.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="task-pages.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">Edit Task</h1>
+    
+    <div class="edit-container">
+        <div class="select-section">
+            <label style="color: #2d3748; font-weight: 600; font-size: 15px; display: block; margin-bottom: 10px;">Select Task:</label>
+            <select id="taskSelect" onchange="showEditOptions()" style="width: 100%; padding: 14px 18px; background: rgba(102, 126, 234, 0.05); border: 2px solid rgba(102, 126, 234, 0.2); border-radius: 10px; color: #2d3748; outline: none;">
+                <option value="">-- Select a task --</option>
+            </select>
+            <div id="taskListDisplay"></div>
+        </div>
+        
+        <div id="editOptions" class="edit-options" style="display: none;">
+            <div class="edit-card" onclick="showEditBox('name')">
+                <h3>Change Chore Name</h3>
+            </div>
+            
+            <div class="edit-card" onclick="showEditBox('reschedule')">
+                <h3>Reschedule</h3>
+            </div>
+            
+            <div class="edit-card" onclick="showEditBox('priority')">
+                <h3>Update Precedence</h3>
+            </div>
+        </div>
+        
+        <div id="editBox" class="edit-box" style="display: none;"></div>
+        
+        <button id="saveBtn" onclick="saveEdit()" class="save-btn" style="display: none;">Save Edit</button>
+    </div>
+    
+    <button onclick="window.location.href='dashboard.html'" class="back-btn">Back to Dashboard</button>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="edit-task.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task</title>
+    <link rel="stylesheet" href="task-pages.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">Add Task</h1>
+    
+    <div class="task-container">
+        <div id="taskList"></div>
+        
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter your task">
+            <button onclick="addTask()" class="add-btn">Add</button>
+        </div>
+        
+        <button onclick="finishAdding()" class="finish-btn">Finish</button>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="add-task.js"></script>
+</body>
+</html>

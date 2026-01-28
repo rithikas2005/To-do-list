@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Task</title>
+    <link rel="stylesheet" href="task-pages.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">View Task</h1>
+    
+    <div class="view-container">
+        <div class="filter-section">
+            <h3 style="color: #2d3748; font-weight: 700; margin-bottom: 20px;">Filter Tasks</h3>
+            <div class="filter-group">
+                <label>Select Task:</label>
+                <select id="taskSelect" onchange="displayTaskDetails()">
+                    <option value="">-- Select a task --</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label>Due Date:</label>
+                <input type="date" id="dueDate" onchange="updateTaskField('dueDate')">
+            </div>
+            
+            <div class="filter-group">
+                <label>Priority:</label>
+                <select id="priority" onchange="updateTaskField('priority')">
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label>Task Category:</label>
+                <input type="text" id="category" readonly>
+            </div>
+            
+            <div class="filter-group">
+                <label>Status:</label>
+                <input type="text" id="status" readonly>
+            </div>
+            
+            <div class="filter-group">
+                <label>Daily Progress:</label>
+                <input type="text" id="progress" readonly>
+            </div>
+        </div>
+        
+        <div class="task-list-section">
+            <h3 style="color: #2d3748; font-weight: 700; margin-bottom: 20px;">All Tasks</h3>
+            <div id="allTasks"></div>
+        </div>
+    </div>
+    
+    <button onclick="window.location.href='dashboard.html'" class="back-btn">Back to Dashboard</button>
+    
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="view-task.js"></script>
+</body>
+</html>

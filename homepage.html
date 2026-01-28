@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Application</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <div class="hero-section">
+        <h1 class="hero-title">Welcome to Your Productivity Hub</h1>
+        <p class="hero-subtitle">Choose your planner and start organizing your life</p>
+    </div>
+
+    <div class="container-wrapper">
+        <div class="planner-container" onclick="window.location.href='login-professional.html'">
+            <div class="icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+            </div>
+            <h2>Professional Precision Planner</h2>
+            <p>Organize your work tasks efficiently</p>
+            <div class="card-shine"></div>
+        </div>
+
+        <div class="planner-container" onclick="window.location.href='login-personal.html'">
+            <div class="icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </div>
+            <h2>Personnel Pillar Planner</h2>
+            <p>Manage your personal goals</p>
+            <div class="card-shine"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <h1 class="page-title">To-Do List Dashboard</h1>
+    
+    <div id="statsWidget" class="stats-widget"></div>
+    
+    <div class="dashboard-container">
+        <div class="feature-card" onclick="window.location.href='add-task.html'">
+            <h3>Add Task</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='view-task.html'">
+            <h3>View Task</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='edit-task.html'">
+            <h3>Edit Task</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='delete-task.html'">
+            <h3>Delete Task</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='progress-tracking.html'">
+            <h3>Progress Tracking</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='reward-system.html'">
+            <h3>Reward System</h3>
+        </div>
+        
+        <div class="feature-card" onclick="window.location.href='data-organisation.html'">
+            <h3>Data Organisation</h3>
+        </div>
+    </div>
+
+    <button onclick="window.location.href='homepage.html'" class="back-home-btn">Back to Home</button>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particles-config.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
