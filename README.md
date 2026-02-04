@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # To-Do List Application
 
 A comprehensive task management application with separate planners for professional and personal tasks.
@@ -122,3 +123,6 @@ http://localhost:3000
 - The app works offline with localStorage fallback
 - Celebration animation appears when tasks are completed
 - Stars are awarded based on task priority (High=3, Medium=2, Low=1)
+=======
+# First-Pro
+>>>>>>> 316fad3f62a25763baf0cb075caf66ac007413be
